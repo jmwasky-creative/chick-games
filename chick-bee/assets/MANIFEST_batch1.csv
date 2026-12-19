@@ -1,0 +1,59 @@
+file,px,use,anim_frame
+chick-bee/assets/img/bee_fly_01.png,256x256,主角 fly,yes
+chick-bee/assets/img/bee_fly_02.png,256x256,主角 fly,yes
+chick-bee/assets/img/bee_fly_03.png,256x256,主角 fly,yes
+chick-bee/assets/img/bee_fly_04.png,256x256,主角 fly,yes
+chick-bee/assets/img/bee_fly_05.png,256x256,主角 fly,yes
+chick-bee/assets/img/bee_fly_06.png,256x256,主角 fly,yes
+chick-bee/assets/img/bee_fly_07.png,256x256,主角 fly,yes
+chick-bee/assets/img/bee_fly_08.png,256x256,主角 fly,yes
+chick-bee/assets/img/bee_collect_01.png,256x256,主角 collect,yes
+chick-bee/assets/img/bee_collect_02.png,256x256,主角 collect,yes
+chick-bee/assets/img/bee_collect_03.png,256x256,主角 collect,yes
+chick-bee/assets/img/bee_collect_04.png,256x256,主角 collect,yes
+chick-bee/assets/img/bee_happy_01.png,256x256,主角 happy,yes
+chick-bee/assets/img/bee_happy_02.png,256x256,主角 happy,yes
+chick-bee/assets/img/bee_hurt_01.png,256x256,主角 hurt,yes
+chick-bee/assets/img/bee_hurt_02.png,256x256,主角 hurt,yes
+chick-bee/assets/img/bee_hurt_03.png,256x256,主角 hurt,yes
+chick-bee/assets/img/bee_idle_01.png,256x256,主角 idle,yes
+chick-bee/assets/img/bee_idle_02.png,256x256,主角 idle,yes
+chick-bee/assets/img/flower_daisy_pink_idle.png,192x192,花朵 daisy pink idle,no
+chick-bee/assets/img/flower_daisy_pink_glow.png,192x192,花朵 daisy pink glow,no
+chick-bee/assets/img/flower_daisy_yellow_idle.png,192x192,花朵 daisy yellow idle,no
+chick-bee/assets/img/flower_daisy_yellow_glow.png,192x192,花朵 daisy yellow glow,no
+chick-bee/assets/img/flower_daisy_purple_idle.png,192x192,花朵 daisy purple idle,no
+chick-bee/assets/img/flower_daisy_purple_glow.png,192x192,花朵 daisy purple glow,no
+chick-bee/assets/img/flower_tulip_pink_idle.png,192x192,花朵 tulip pink idle,no
+chick-bee/assets/img/flower_tulip_pink_glow.png,192x192,花朵 tulip pink glow,no
+chick-bee/assets/img/flower_tulip_yellow_idle.png,192x192,花朵 tulip yellow idle,no
+chick-bee/assets/img/flower_tulip_yellow_glow.png,192x192,花朵 tulip yellow glow,no
+chick-bee/assets/img/flower_tulip_purple_idle.png,192x192,花朵 tulip purple idle,no
+chick-bee/assets/img/flower_tulip_purple_glow.png,192x192,花朵 tulip purple glow,no
+chick-bee/assets/img/flower_clover_pink_idle.png,192x192,花朵 clover pink idle,no
+chick-bee/assets/img/flower_clover_pink_glow.png,192x192,花朵 clover pink glow,no
+chick-bee/assets/img/flower_clover_yellow_idle.png,192x192,花朵 clover yellow idle,no
+chick-bee/assets/img/flower_clover_yellow_glow.png,192x192,花朵 clover yellow glow,no
+chick-bee/assets/img/flower_clover_purple_idle.png,192x192,花朵 clover purple idle,no
+chick-bee/assets/img/flower_clover_purple_glow.png,192x192,花朵 clover purple glow,no
+chick-bee/assets/img/flower_sunflower_pink_idle.png,192x192,花朵 sunflower pink idle,no
+chick-bee/assets/img/flower_sunflower_pink_glow.png,192x192,花朵 sunflower pink glow,no
+chick-bee/assets/img/flower_sunflower_yellow_idle.png,192x192,花朵 sunflower yellow idle,no
+chick-bee/assets/img/flower_sunflower_yellow_glow.png,192x192,花朵 sunflower yellow glow,no
+chick-bee/assets/img/flower_sunflower_purple_idle.png,192x192,花朵 sunflower purple idle,no
+chick-bee/assets/img/flower_sunflower_purple_glow.png,192x192,花朵 sunflower purple glow,no
+chick-bee/assets/img/heart_full.png,96x96,爱心满,no
+chick-bee/assets/img/heart_empty.png,96x96,爱心空,no
+chick-bee/assets/img/heart_break_01.png,96x96,爱心扣减,yes
+chick-bee/assets/img/heart_break_02.png,96x96,爱心扣减,yes
+chick-bee/assets/img/hazard_leaf_01.png,128x128,障碍 leaf,yes
+chick-bee/assets/img/hazard_leaf_02.png,128x128,障碍 leaf,yes
+chick-bee/assets/img/hazard_petal_01.png,128x128,障碍 petal,yes
+chick-bee/assets/img/hazard_petal_02.png,128x128,障碍 petal,yes
+chick-bee/assets/img/hazard_bug_01.png,128x128,障碍 bug,yes
+chick-bee/assets/img/hazard_bug_02.png,128x128,障碍 bug,yes
+chick-bee/assets/img/hazard_pebble_01.png,128x128,障碍 pebble,yes
+chick-bee/assets/img/hazard_pebble_02.png,128x128,障碍 pebble,yes
+chick-bee/assets/img/bg_garden_meadow.jpg,1920x1080,关卡1 春日草地主背景,no
+chick-bee/assets/img/cloud_tile.png,256x256,云层平铺,no
+chick-bee/assets/img/fg_meadow.png,1920x256,草地前景条,no
