@@ -1,0 +1,52 @@
+file,px,use,anim_frame
+chick-bee/assets/img/bg_garden_flowerbed.jpg,1920x1080,关卡2 花坛,no
+chick-bee/assets/img/bg_garden_path.jpg,1920x1080,关卡3 小径,no
+chick-bee/assets/img/bg_garden_fence.jpg,1920x1080,关卡4 篱笆,no
+chick-bee/assets/img/bg_garden_thicket.jpg,1920x1080,关卡5 树丛,no
+chick-bee/assets/img/bg_garden_pond.jpg,1920x1080,关卡6 水池,no
+chick-bee/assets/img/bg_garden_cloud.jpg,1920x1080,关卡7 云上,no
+chick-bee/assets/img/bg_garden_hive_out.jpg,1920x1080,关卡8 蜂巢外,no
+chick-bee/assets/img/bg_garden_hive_in.jpg,1920x1080,关卡9 蜂巢内,no
+chick-bee/assets/img/nectar_drop_01.png,64x64,花蜜滴闪光,yes
+chick-bee/assets/img/nectar_drop_02.png,64x64,花蜜滴闪光,yes
+chick-bee/assets/img/nectar_drop_03.png,64x64,花蜜滴闪光,yes
+chick-bee/assets/img/hive.png,256x256,目标蜂巢,no
+chick-bee/assets/img/jar_empty.png,128x160,空蜜罐,no
+chick-bee/assets/img/jar_full.png,128x160,满蜜罐,no
+chick-bee/assets/img/btn_play.png,128x128,按钮 开始,no
+chick-bee/assets/img/btn_map.png,128x128,按钮 选关,no
+chick-bee/assets/img/btn_pause.png,128x128,按钮 暂停,no
+chick-bee/assets/img/btn_resume.png,128x128,按钮 继续,no
+chick-bee/assets/img/btn_replay.png,128x128,按钮 重玩,no
+chick-bee/assets/img/btn_back.png,128x128,按钮 返回,no
+chick-bee/assets/img/btn_next.png,128x128,按钮 下一关,no
+chick-bee/assets/img/btn_sound_on.png,128x128,按钮 声音开,no
+chick-bee/assets/img/btn_sound_off.png,128x128,按钮 声音关,no
+chick-bee/assets/img/btn_album.png,128x128,按钮 图鉴,no
+chick-bee/assets/img/btn_confirm.png,128x128,按钮 确认,no
+chick-bee/assets/img/ui_start_bg.jpg,1920x1080,开始界面底板,no
+chick-bee/assets/img/ui_level_bg.jpg,1920x1080,选关界面底板,no
+chick-bee/assets/img/ui_pause_bg.jpg,1920x1080,暂停界面底板,no
+chick-bee/assets/img/ui_result_bg.jpg,1920x1080,结算界面底板,no
+chick-bee/assets/img/ui_album_bg.jpg,1920x1080,图鉴界面底板,no
+chick-bee/assets/img/ui_album_frame.png,256x256,图鉴框,no
+chick-bee/assets/img/progress_bar.png,640x32,进度条底,no
+chick-bee/assets/img/progress_fill.png,640x32,进度条填充,no
+chick-bee/assets/img/fx_collect_01.png,128x128,采蜜特效,yes
+chick-bee/assets/img/fx_collect_02.png,128x128,采蜜特效,yes
+chick-bee/assets/img/fx_collect_03.png,128x128,采蜜特效,yes
+chick-bee/assets/img/fx_collect_04.png,128x128,采蜜特效,yes
+chick-bee/assets/img/fx_collect_05.png,128x128,采蜜特效,yes
+chick-bee/assets/img/fx_collect_06.png,128x128,采蜜特效,yes
+chick-bee/assets/img/fx_hit_01.png,128x128,受击特效,yes
+chick-bee/assets/img/fx_hit_02.png,128x128,受击特效,yes
+chick-bee/assets/img/fx_hit_03.png,128x128,受击特效,yes
+chick-bee/assets/img/fx_hit_04.png,128x128,受击特效,yes
+chick-bee/assets/img/fx_clear_01.png,256x256,过关庆祝,yes
+chick-bee/assets/img/fx_clear_02.png,256x256,过关庆祝,yes
+chick-bee/assets/img/fx_clear_03.png,256x256,过关庆祝,yes
+chick-bee/assets/img/fx_clear_04.png,256x256,过关庆祝,yes
+chick-bee/assets/img/fx_clear_05.png,256x256,过关庆祝,yes
+chick-bee/assets/img/fx_clear_06.png,256x256,过关庆祝,yes
+chick-bee/assets/img/fx_clear_07.png,256x256,过关庆祝,yes
+chick-bee/assets/img/fx_clear_08.png,256x256,过关庆祝,yes
